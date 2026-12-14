@@ -4,7 +4,7 @@
 
 One loopback process with a same-origin responsive browser UI and a pure Python domain package. No distributed queues, cloud dependency or client-held Spotify secrets. This minimizes private data movement and makes simulation reproducible. Cost is local setup and explicit recovery after shutdown. Keep a synthetic demo build independent of authorization. No runtime stack installed in Phase 0.
 
-Future monorepo boundaries, introduced only when used:
+Phase 1 implements the pure domain in `backend/domain.py` and in-memory synthetic services in `backend/application/`. The [offline contract](phases/PHASE_01.md) uses standard-library validation and full immutable draft equality for confirmation. The remaining boundaries are introduced only when used.
 
 - backend/domain accepts immutable occurrences, resolved evidence, constraints and settings. Returns blocks, ordering, cost components, explanations or typed conflicts. No HTTP, database, Spotify identifiers as grouping logic, framework types or hidden I/O.
 - backend/application owns import, validation, immutable baseline, recommendation, draft commands, confirmation and reconciliation. Ports separate source reader, independent evidence resolver, state store and optional positional writer. Provide only synthetic implementations initially. No path from Spotify to a resolver without clearance.

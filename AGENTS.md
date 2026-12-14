@@ -1,6 +1,6 @@
 # Contributor instructions
 
-Read docs/FEASIBILITY.md and docs/ROADMAP.md before work. Phase 0 only unless explicitly advanced. No Spotify requests, writes, publication, commits, paid dependencies or large downloads without authorization and applicable clearance. Live write tests require separate approval and a disposable playlist.
+Read docs/FEASIBILITY.md and docs/ROADMAP.md before work. Through Phase 1 only unless explicitly advanced. Phase 1 is synthetic and offline. No Spotify requests, writes, publication, commits, paid dependencies or large downloads without authorization and applicable clearance. Live write tests require separate approval and a disposable playlist.
 
 Track A uses only synthetic or independently cleared data. Track B stays disabled until the policy questions in docs/FEASIBILITY.md have authoritative answers. Endpoint documentation, native behavior and user consent alone cannot clear integration. Keep development and deployment free within the existing subscription.
 

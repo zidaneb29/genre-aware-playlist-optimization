@@ -4,24 +4,27 @@ Propose a custom playlist order by style while keeping each primary artist toget
 
 The planned editor lets you review genre sections and artist blocks together or separate recurring artists from singleton recordings. Local files stay at the end unless you opt into integration. Ordinary sorting and previous-version restoration remain with [Spotify where available](docs/NATIVE_FEATURE_AUDIT.md).
 
-**Phase 0 only.** This repository contains research, design and offline feasibility checks. No optimizer, editor or Spotify client is implemented. Spotify processing is blocked pending [policy review](docs/FEASIBILITY.md). The planned public demo uses synthetic examples. Development and deployment must remain free beyond the existing subscription.
+**Phase 1 is complete and independently accepted.** The Python package ingests synthetic playlists, validates occurrence permutations, plans positional moves and simulates confirmed execution and reconciliation. No optimizer, editor or Spotify client is implemented. Spotify processing is blocked pending [policy review](docs/FEASIBILITY.md). Development and deployment must remain free beyond the existing subscription.
 
-Start with the [phase report](docs/phases/PHASE_00.md), [product contract](docs/PRODUCT_SPEC.md), [architecture](docs/ARCHITECTURE.md) and [roadmap](docs/ROADMAP.md).
+Start with the [Phase 1 report](docs/phases/PHASE_01.md), [product contract](docs/PRODUCT_SPEC.md), [architecture](docs/ARCHITECTURE.md) and [roadmap](docs/ROADMAP.md). The [Phase 0 probe](docs/phases/PHASE_00.md) remains a preliminary artifact.
 
 ## Offline checks
 
-Run the tests from the repository root with Python 3.12. No packages or credentials are required.
+Use CPython 3.12 from the checkout root. No installation of the package, third-party runtime dependencies or credentials required. In Windows PowerShell, check for a registered 3.12 interpreter. If absent, use an existing 3.12 executable by full path or install standard CPython 3.12 with the Windows launcher. A Store alias alone can fail.
+
+```powershell
+py -0p
+py -3.12 -m venv --without-pip .venv
+.\.venv\Scripts\python.exe -B -m unittest -v
+.\.venv\Scripts\python.exe -B benchmark.py
+```
+
+The benchmark is optional. With a working Python 3.12 on PATH, the direct offline check is
 
 ```powershell
 python -B -m unittest -v
 ```
 
-For the optional local configuration check, use an existing ignored .env matching [.env.example](.env.example).
-
-```powershell
-python -B phase0_probe.py
-```
-
-Use simple KEY=value lines, optionally quoted. This checks only client ID syntax and the expected numeric loopback callback on port 8000. It cannot verify credentials, dashboard registration or account access. Never share the file or authorization details.
+The legacy configuration diagnostic is outside Phase 1. Keep private configuration out of tests and benchmarks.
 
 Project code is [MIT licensed](LICENSE). External data has separate terms.

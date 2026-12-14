@@ -3,6 +3,8 @@
 | Priority | Outcome | Prerequisite and difficulty |
 |---|---|---|
 | Core 1 | Lossless ingestion, duplicate-safe slots, local tail, conflict reports, simulated moves and recovery | Phase 1. Medium offline, high remote. |
+| Future editor | Stable non-music sections for podcasts, audiobooks and chapters near the end, subject to verified provider capabilities | Preserve relative order and exclude from music calculations. |
+| Phase 4 research | Compare greedy positional move counts to exact small-instance minima and alternative batching heuristics | Include protected intervals and the five-slot counterexample in the Phase 1 report. |
 | Core 2 | Distinct-recording classification, uncertainty, corrections, unified default and independent populations with selectable precedence, genre granularity and optional verified local integration | Phases 2–3. High identity risk. |
 | Core 3 | Interactive hierarchy, custom sections, constrained reverse, search, bulk moves, undo/redo, reset, comparison and confirmation | Phases 3–5. Accessible commands and validation. |
 | Core 4 | Independent evaluation, reproducible local setup and public synthetic demonstration | Quality gates and licenses. Medium. |
