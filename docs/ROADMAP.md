@@ -1,14 +1,14 @@
 # Delivery gates
 
-Each phase depends on the preceding accepted artifacts. Offline work may continue independently of Spotify clearance. These are proposed tests, not achieved metrics.
+Each phase depends on the preceding accepted artifacts. Offline work may continue independently of Spotify clearance. See the linked phase reports for measured results.
 
 | Phase | Work and dependencies | Exit test and open decision |
 |---|---|---|
 | 0 · foundation | Inspect repository, evidence, contracts and probes | Offline suite passes, risks and unknowns recorded. Review product defaults. |
 | 1 · ingestion and execution simulation | Synthetic reader, immutable snapshots, occurrence validator, range simulator and conflict states | Test empty, 1, 100, 101 and 10,000 slots. Exact multiplicity, zero silent losses, stop on every injected drift, missing page, timeout and quota exhaustion. Exhaustively replay all target permutations through six slots. Meet all validation gates below. |
-| 2A · [feasibility](phases/PHASE_02A.md) | Field rights, bounded public smoke test, evaluation design | [Final experiment](phases/02A_FINAL.md) accepted. Offline-only 2B requires separate approval. |
-| 2B · metadata engineering | Retrieval, normalization, entity resolution | Require authorization and [entry gates](phases/02A_FINAL.md). Measure precision, coverage and abstention. No automatic homonym merges. |
-| 2C · genre evaluation | Taxonomy, classification and independent review | Freeze references and thresholds before held-out scoring. Report evidence levels, lineage and accuracy with denominators. |
+| 2A · [feasibility](phases/PHASE_02A.md) | Field rights, bounded public smoke test, evaluation design | [Final experiment](phases/02A_FINAL.md) accepted. Offline-only 2B subsequently authorized. |
+| 2B · [metadata engineering](phases/PHASE_02B.md) | Offline retrieval, normalization and identity verification | Complete and accepted for publication. Synthetic results only. General discovery still needs a cleared catalog. |
+| 2C · genre evaluation | Taxonomy, classification and independent review | Separate authorization required. Freeze references and thresholds before held-out scoring. Report evidence levels, lineage and accuracy with denominators. |
 | 3 · core | Contracted artist blocks and deterministic baseline | Exact permutation and zero unauthorized splits on every fixture. Identical repeated output and explicit conflicts on infeasible inputs. Test duplicate vs distinct versions, unresolved identity, both population orders, local integration, granularity and reversal invariants. |
 | 4 · evaluation | Frozen corpora, baselines and oracle | Report paired results on at least three size bands and oracle comparisons through eight blocks. Select simplest method supported by independent judgments. |
 | 5 · editor | Validated commands and responsive hierarchy | Keyboard and touch tests for custom section creation, group moves, correction, undo, reset and comparison. Every edit invalidates prior confirmation. Decide drag library after prototype. |

@@ -4,7 +4,7 @@ Propose a custom playlist order by style while keeping each primary artist toget
 
 The planned editor lets you review genre sections and artist blocks together or separate recurring artists from singleton recordings. Local files stay at the end unless you opt into integration. Ordinary sorting and previous-version restoration remain with [Spotify where available](docs/NATIVE_FEATURE_AUDIT.md).
 
-**[Phase 2A feasibility research](docs/phases/02A_FINAL.md) is complete and independently accepted.** Offline historical genre indexing and retrieval worked. General recording identity resolution remains unresolved. Live MusicBrainz access is stopped pending clarification. Phase 2B is recommended only for offline metadata engineering and requires separate authorization.
+**[Phase 2B offline metadata engineering](docs/phases/PHASE_02B.md) is complete and accepted for publication.** It builds on [accepted Phase 2A research](docs/phases/02A_FINAL.md). Run `python -B metadata_eval.py` for authored challenges and synthetic timings. The matcher verifies supplied identities against candidate observations. Broad discovery remains costly and needs an independent candidate catalog. Phase 2C requires separate authorization. Live MusicBrainz access remains stopped pending clarification.
 
 Phase 1 remains independently accepted. The Python package ingests synthetic playlists, validates occurrence permutations, plans positional moves and simulates confirmed execution and reconciliation. No production classifier, optimizer, editor or Spotify client is implemented. Spotify processing is blocked pending [policy review](docs/FEASIBILITY.md). Development and deployment must remain free beyond the existing subscription.
 
