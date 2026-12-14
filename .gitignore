@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private configuration, provider state and local research
+.env.*
+!.env.example
+.cache*
+.spotify*
+*token*.json
+*credential*.json
+*.sqlite*
+*.db*
+*.log
+private/
+logs/
+snapshots/
+research-dumps/
+backups/
+local-data/
+oauth/
+node_modules/
