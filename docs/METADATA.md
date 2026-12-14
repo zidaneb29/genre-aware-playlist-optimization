@@ -1,6 +1,10 @@
 # Independent genre evidence · 13 December 2026
 
-No provider receives Spotify data. Independent examples only. Free access, reusable facts and permission to redistribute a dataset are distinct. Last.fm excluded by project choice, without relying on a universal pricing claim.
+[Phase 2A is accepted](phases/02A_FINAL.md). Offline indexing and retrieval were demonstrated. General recording identity remains unresolved. Live MusicBrainz access stays stopped pending clarification.
+
+The [Phase 2A follow-up](phases/02A_FOLLOWUP.md) measured Wikidata statements on 2/5 provisionally identified album tracks. MusicBrainz recording coverage remains undefined. See the [rights ledger](phases/02A_RIGHTS.md). Treat historical imports and MusicBrainz tags as potentially dependent.
+
+No provider receives Spotify data. Independent examples only. Free access, reusable facts and permission to redistribute a dataset are distinct. Live Last.fm excluded by project choice, without relying on a universal pricing claim.
 
 | Candidate | Evidence and feasibility | Operational and license boundary |
 |---|---|---|
@@ -10,11 +14,11 @@ No provider receives Spotify data. Independent examples only. Free access, reusa
 | [Discogs](https://support.discogs.com/hc/en-us/articles/360009334593-API-Terms-of-Use) | Release/master genres and styles may help identify a pressing. Weak on compilations. Defer credentials and integration. | Separate CC0 fields from restricted content. Store only as necessary, display freshness within six hours of source changes, review credit/link rules. Verify current account limits before use, stop on throttle. |
 | Authored synthetic taxonomy | First test source. Include overlapping styles, disconnected nodes, ambiguous credits, remixes, missing tags and conflicts. | Version and license independently. No reference dump, art or paid service required. |
 
-Numerical Wikidata and Discogs ceilings not established. No default cache for uncertain fields. A public [Beatles identifier](https://musicbrainz.org/artist/b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d/details) served only as a transport test, not a coverage sample.
+See Phase 2A for Wikimedia limits. Discogs ceilings remain unresolved. No default cache for uncertain fields. The Beatles served as a Phase 0 control and later as one frozen Phase 2A artist.
 
 ## Resolution contract
 
 1. Preserve source identity and raw credit order in the permitted working session. Match stable identifiers first. Normalize Unicode, punctuation and case for candidate search only. Keep version descriptors. Cross-check title, artist credits, duration, release context and live/remix qualifiers. A shared ISRC alone is insufficient. Competing matches or homonyms require review. Never join by normalized name alone.
 2. Record source, entity kind and ID, evidence level, observed date, license, votes if present, taxonomy revision and conflict reasons separately from identity certainty. Missing evidence differs from an unmapped tag. Neither similarity nor votes are calibrated probabilities.
 3. For recurring artists prefer reviewed whole-career tags, corroborated by a diverse sample of independent releases across eras when allowed. Deduplicate editions and cap contributions per release group. Mark partial coverage. Never multiply stylistic weight by playlist duplicates. For singletons prefer recording evidence, then clearly marked matched release, then artist proxy. Reject misleading compilation inference. Keep mixed or unknown if unsupported.
-4. Phase 2 pilot on a small rights-cleared stratified set. Predeclare request cap, references and review labels. Report identity precision, unresolved rate, direct recording coverage, fallback shares, disagreement and macro-F1 separately by entity type. Separate artists across tuning and evaluation. No coverage estimates yet.
+4. Use the [expanded evaluation design](phases/02A_EVALUATION.md) after review. Keep tuning and evaluation artist-disjoint.

@@ -1,0 +1,13 @@
+key,revision,p434_active,p434_deprecated,p136,p136_referenced,outcome,style_example_qid,recording_a_candidate,recording_b_candidate
+1,2582166615,1,0,11,6,specific,Q206159,Q839842,shared-title
+2,2582168960,1,0,2,2,broad,Q37073,Q1764379,shared-title
+3,2579303282,1,0,1,1,broad,Q193207,missing,missing
+4,2563881964,1,0,1,1,broad,Q193207,missing,missing
+5,2577044353,1,0,3,1,specific,Q20474,missing,Q6917207
+6,2574089660,16,0,8,8,specific,Q9149801,Q1970645,shared-title
+7,2581794038,1,0,1,1,geographic,Q2346484,missing,missing
+8,2581823297,1,1,14,1,specific,Q815536,Q708698,shared-title
+9,,,,,,validation,,Q863433,Q2378884
+10,,,,,,validation,,Q148511,Q124507936
+11,2576724938,1,0,1,1,broad,Q817138,Q7458881,Q4728851
+12,2580894060,1,0,4,0,specific-unreferenced,Q592330,missing,Q134007020

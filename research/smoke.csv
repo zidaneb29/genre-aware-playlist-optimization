@@ -1,0 +1,13 @@
+stratum,artist,expected_artist,recording_a,recording_b,challenges
+mainstream,The Beatles,Liverpool quartet,Help! (1965 UK album studio),Help! (Hollywood Bowl 1965 live),studio-live editions
+mainstream,Taylor Swift,US singer,Love Story (Fearless 2008),Love Story (Taylor's Version 2021),rerecording similar-title
+niche,Grouper,Liz Harris,Heavy Water/I'd Rather Be Sleeping (Dragging a Dead Deer),Alien Observer (A I A),sparse-risk
+niche,William Basinski,US tape composer,dlp 1.1 (Disintegration Loops I),dlp 1.2 (Disintegration Loops IV),similar-title sparse-risk
+electronic,Burial,William Bevan,Archangel (Untrue),Four Tet and Burial - Moth (2009 split),collaboration credit-order
+electronic,Aphex Twin,Richard D James,Windowlicker (original single),Windowlicker (End-Roll version),alternate sparse-risk
+regional,Nass El Ghiwane,Moroccan group,Ya Sah (original studio sought),Mahmouma (original studio sought),Arabic transliteration edition-uncertain
+regional,Stromae,Belgian Paul Van Haver,Alors on danse (Cheese),Alors on danse (Kanye West remix),French remix collaboration
+evolution,Radiohead,Oxford band,Creep (Pablo Honey studio also 1992 single),Idioteque (Kid A),edition-equivalence style-shift
+evolution,Beyoncé,US solo artist,Crazy in Love (Dangerously in Love with Jay-Z),Texas Hold 'Em (Cowboy Carter studio),departure collaboration 2024
+ambiguous,Air,French duo,Sexy Boy (Moon Safari),All I Need (Moon Safari with Beth Hirsch),homonym collaboration
+ambiguous,Lorde,Ella Yelich-O'Connor,Royals (Pure Heroine),What Was That (Virgin 2025),stage-name recent

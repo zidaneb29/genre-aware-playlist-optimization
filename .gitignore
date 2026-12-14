@@ -236,6 +236,13 @@ private/
 logs/
 snapshots/
 research-dumps/
+metadata-research/
+*.bz2
+research/*requests.json
+research/*requests.lock
+research/*requests.tmp
+research/lastfm-*.json
+research/tagtraum-*.json
 backups/
 local-data/
 oauth/

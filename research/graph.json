@@ -1,0 +1,10 @@
+{
+  "version": "synthetic-1",
+  "nodes": {"a":"Lattice", "b":"Ribbon", "c":"Woven pulse", "d":"Amber weave", "e":"Hollow", "f":"Hollow step"},
+  "aliases": {"weave":["c"], "step":["d","f"]},
+  "subgenre_of": [["c","a"],["c","b"],["d","c"],["f","e"]],
+  "fusion_of": [["c","a"],["c","b"]],
+  "influenced_by": [["d","b"]],
+  "exclude": {"rainy":"mood","coastal":"geography","1980s":"era","bilingual":"language","tape":"production"},
+  "unmapped": ["glass swing"]
+}

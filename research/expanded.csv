@@ -1,0 +1,61 @@
+stratum,split,artist,recording_a,recording_b,challenges
+mainstream,tune,Adele,Hello (25),Rolling in the Deep (21),common-title
+mainstream,tune,ABBA,Dancing Queen (Arrival),Waterloo (English single),edition language
+mainstream,tune,Prince,Purple Rain (album),Kiss (Parade),credit
+mainstream,tune,Madonna,Frozen (Ray of Light),Like a Prayer (album),common-title
+mainstream,tune,Ed Sheeran,Shape of You (Divide),Photograph (Multiply),common-title
+mainstream,hold,Whitney Houston,I Will Always Love You (Bodyguard),How Will I Know (debut),cover
+mainstream,hold,Queen,Bohemian Rhapsody (1975),Love of My Life (Live Killers),live
+mainstream,hold,Billie Eilish,Birds of a Feather (album),Ocean Eyes (debut EP),recent
+mainstream,hold,Bruno Mars,Grenade (album),24K Magic (album),era
+mainstream,hold,Elton John,Candle in the Wind (1973),Candle in the Wind 1997,alternate
+niche,tune,Low,Lullaby (I Could Live in Hope),Days Like These (HEY WHAT),shift
+niche,tune,Tim Hecker,Chimeras (Harmony in Ultraviolet),Virginal II (Virgins),numbered
+niche,tune,Vashti Bunyan,Diamond Day (1970),Here Before (Lookaftering),era
+niche,tune,The Microphones,I Want Wind to Blow (The Glow Pt. 2),The Moon (same album),alias
+niche,tune,Julianna Barwick,The Magic Place (album),Inspirit (Healing Is a Miracle),sparse-risk
+niche,hold,Linda Perhacs,Chimacum Rain (Parallelograms),Dolphin (Parallelograms),old
+niche,hold,Stars of the Lid,Requiem for Dying Mothers Part 1,Requiem for Dying Mothers Part 2,numbered
+niche,hold,Ichiko Aoba,Porcelain (Windswept Adan),Dawn in the Adan (album),translation
+niche,hold,Duster,Inside Out (Stratosphere),Gold Dust (Stratosphere),common-title
+niche,hold,Broadcast,Come On Let's Go (2000),Tears in the Typing Pool (Tender Buttons),homonym
+electronic,tune,Boards of Canada,Roygbiv (Music Has the Right to Children),Dayvan Cowboy (Campfire Headphase),edition
+electronic,tune,Daft Punk,One More Time (Discovery),Harder Better Faster Stronger (Alive 2007),live medley
+electronic,tune,Goldie,Inner City Life (single),Timeless (album suite),overlap
+electronic,tune,SOPHIE,Bipp (original),Bipp (Autechre remix),remix
+electronic,tune,Jeff Mills,The Bells (Kat Moda EP),Changes of Life (Waveform Transmission Vol 1),edition
+electronic,hold,Caribou,Odessa (Swim),Home (Suddenly),common-title
+electronic,hold,Jon Hopkins,Open Eye Signal (Immunity),Emerald Rush (Singularity),edition
+electronic,hold,Squarepusher,My Red Hot Car (original),My Red Hot Car (Girl mix),remix
+electronic,hold,The Chemical Brothers,Galvanize (Push the Button),Hey Boy Hey Girl (Surrender),credit
+electronic,hold,Underworld,Born Slippy (original),Born Slippy .NUXX,alternate
+regional,tune,Oum Kalthoum,Enta Omri (1964),Al Atlal (1966),Arabic live
+regional,tune,ElGrandeToto,Pablo (Caméléon),Mghayer (Caméléon),Morocco spelling
+regional,tune,Fela Kuti,Zombie (album),Water No Get Enemy (Expensive Shit),credit
+regional,tune,Cesária Évora,Sodade (Miss Perfumado),Angola (Miss Perfumado),diacritics
+regional,tune,Priyanka Chopra,In My City (single),Exotic (single),collaboration
+regional,hold,Ali Farka Touré,Ai Du (Talking Timbuktu),Gomni (Talking Timbuktu),collaboration
+regional,hold,Amália Rodrigues,Estranha Forma de Vida (1960s),Povo Que Lavas No Rio (1960s),edition
+regional,hold,Tinariwen,Sastanàqqàm (Elwan),Nànnuflày (Elwan),diacritics
+regional,hold,Rosalía,Malamente (El Mal Querer),Saoko (Motomami),Spanish shift
+regional,hold,Fairuz,Li Beirut (studio),Nassam Alayna El Hawa (studio),Arabic edition
+evolution,tune,David Bowie,Space Oddity (1969 single),Lazarus (Blackstar),era
+evolution,tune,Björk,Human Behaviour (Debut),Ancestress (Fossora),credit
+evolution,tune,Kanye West,Through the Wire (College Dropout),On Sight (Yeezus),alias
+evolution,tune,Miles Davis,So What (Kind of Blue),Pharaoh's Dance (Bitches Brew),era
+evolution,tune,Talk Talk,It's My Life (1984),After the Flood (Laughing Stock),common-title
+evolution,hold,Bon Iver,Skinny Love (For Emma),33 GOD (22 A Million),punctuation
+evolution,hold,The Weeknd,Wicked Games (House of Balloons original),Blinding Lights (After Hours),edition
+evolution,hold,Paramore,Misery Business (Riot!),Hard Times (After Laughter),shift
+evolution,hold,Neil Young,Heart of Gold (Harvest),Transformer Man (Trans),shift
+evolution,hold,Kylie Minogue,I Should Be So Lucky (Kylie),Padam Padam (Tension),era
+ambiguous,tune,Justice (French duo),D.A.N.C.E. (Cross),Genesis (Cross),punctuation
+ambiguous,tune,Suede (UK band),Animal Nitrate (debut),Beautiful Ones (Coming Up),alias
+ambiguous,tune,Common (US rapper),The Light (Like Water for Chocolate),The Corner (Be),alias
+ambiguous,tune,Can (German band),Vitamin C (Ege Bamyasi),Halleluhwah (Tago Mago),common-word
+ambiguous,tune,John Williams (film composer),Main Title (Star Wars 1977),The Imperial March (1980 soundtrack),orchestra-credit
+ambiguous,hold,John Williams (classical guitarist),Cavatina (Deer Hunter soundtrack),Asturias (studio solo),credit version
+ambiguous,hold,Phoenix (French band),1901 (Wolfgang Amadeus Phoenix),Lisztomania (same album),numeric
+ambiguous,hold,Japan (UK band),Ghosts (Tin Drum),Quiet Life (album),geography
+ambiguous,hold,Boston (US band),More Than a Feeling (debut),Peace of Mind (debut),geography
+ambiguous,hold,Texas (Scottish band),Say What You Want (White on Blonde),Inner Smile (2000 single),geography
