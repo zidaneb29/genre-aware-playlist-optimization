@@ -4,7 +4,7 @@
 
 ## Independent review and closeout
 
-The reviewer reproduced six passing tests and approved the architecture and mathematical direction in principle. The [native audit](../NATIVE_FEATURE_AUDIT.md) separates mobile observations, documented capabilities and reported Actions limitations. Delegate ordinary playlist operations and past-version restoration. Keep draft editing and safe reconciliation. The classification unit is a distinct recording, while the preservation unit remains an occurrence.
+The architecture and mathematical direction received approval in principle. The reported six-test external run lacks supporting execution records. The [native audit](../NATIVE_FEATURE_AUDIT.md) separates mobile observations, documented capabilities and reported Actions limitations. Delegate ordinary playlist operations and past-version restoration. Keep draft editing and safe reconciliation. The classification unit is a distinct recording, while the preservation unit remains an occurrence.
 
 Track A uses independent data only. Track B remains blocked by [policy questions](../FEASIBILITY.md) even for reads. The [Phase 1 checklist](../ROADMAP.md) records five probe limitations. No production reader or writer was added. No new provider requests, authentication or private playlist inspection during closeout.
 

@@ -4,7 +4,7 @@
 
 ## Scope and validation
 
-Independent review on Linux CPython 3.13.5 passed 52 tests in 0.514 s and reproduced the original artist counts including 46 statements, 22 with references. Rights, source review, evaluation design and proposed architecture were accepted in principle. Review reproduced a null genre for a novalue snak.
+The reported external 52-test run and statement recount lack execution records. Rights, source review, evaluation design and proposed architecture were accepted in principle. Review identified a null genre for a novalue snak.
 
 Two fresh Special:EntityData responses returned HTTP 200. Both lacked **labels.en**. The old required English label access explains a reproducible KeyError. Byte lengths match the original rechecks. Without original payloads or revision IDs, identical content cannot be proven. This was a parser assumption. The already reviewed artist sitelinks and expected QIDs establish identity here.
 

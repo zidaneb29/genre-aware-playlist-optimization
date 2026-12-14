@@ -4,7 +4,7 @@
 
 **Phase 2B remains a no-go.** The [targeted follow-up](02A_FOLLOWUP.md) verified five album tracks within Wikidata and found direct genre statements on two. No regional recording or controlled version pair passed. MusicBrainz remains stopped. The original measurements below are retained as historical evidence. Track B remains blocked by [policy questions](../FEASIBILITY.md).
 
-Independent Linux review reproduced 52 tests and the 46 original P136 statements, 22 with references. The follow-up corrected missing English label and non-value handling, added a private request ledger and [24-target crosswalk](../../research/crosswalk.csv), and passed 65 offline tests. The follow-up report records the new 15 requests, endpoint restrictions, adjudication and archive recommendation. Old commands below describe the original run only.
+The reported external 52-test run and recount of P136 statements lack execution records. The original local study recorded 46 statements, 22 with references. The follow-up corrected missing English label and non-value handling, added a private request ledger and [24-target crosswalk](../../research/crosswalk.csv), and passed 65 offline tests locally. The follow-up report records the new 15 requests, endpoint restrictions, adjudication and archive recommendation. Old commands below describe the original run only.
 
 [Rights ledger](02A_RIGHTS.md) · [Pinned implementation and archive review](02A_SOURCES.md) · [Expanded evaluation and gates](02A_EVALUATION.md) · [Research files](../../research/)
 

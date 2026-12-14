@@ -2,7 +2,7 @@
 
 **Phase 1 and its targeted corrections passed independent review and were approved for publication.** This development checkpoint covers offline simulation with authored synthetic data only. See the [acceptance criteria](../ROADMAP.md) and [Windows instructions](../../README.md).
 
-The independent reviewer reproduced all 43 passing tests and every benchmark move count. A separate exhaustive check covered 1,549 feasible combinations of protected positions and target permutations through six occurrences. The reviewer found no protected-position violations. This additional check is separate from the repository test count.
+Earlier correspondence reported an external 43-test run, matching benchmark move counts and a separate check of 1,549 protected-position cases. Execution records are unavailable for those claims. The acceptance decision and local measurements below stand separately.
 
 ## Contract and design decisions
 
@@ -36,7 +36,7 @@ Reconciliation starts by observing. Unchanged verified state means no further mo
 
 ## Independent review and corrections
 
-The reviewer reported 33 passing tests on Linux CPython 3.13.5, matching move counts, and reproduced a lost stop after a callback exception, stale confirmation, and an over-budget invocation. Further findings covered sparse local tags, overly broad movement blocks, reused revision IDs and greedy move counts. The contracts above incorporate the corrections.
+The earlier 33-test external run and matching move counts are unsubstantiated. Review findings included a lost stop after a callback exception, stale confirmation, and an over-budget invocation. Further findings covered sparse local tags, overly broad movement blocks, reused revision IDs and greedy move counts. The contracts above incorporate the corrections.
 
 Unexpected ordinary exceptions now record a stopped result before propagating. FAILED means the next write had not begun. UNCERTAIN covers an exception during application or verification. The checkpoint retains verified count, last state, expected order when computed, and exception class only. Explicit simulated refusals return BLOCKED. Callers must avoid logging raw exceptions or playlist state. Reconciliation is mandatory after all stops. A revision label collision now uses a suffix without advancing the change counter twice. Process termination, interpreter crashes, power loss and resource exhaustion that prevents checkpoint creation cannot be recovered in memory.
 

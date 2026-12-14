@@ -1,6 +1,6 @@
 # Phase 2A · accepted feasibility milestone
 
-Independent review accepted Phase 2A. The reviewer reconstructed the project and reproduced all 74 pre-publication tests on Linux CPython 3.13 in 0.556 seconds. The reviewer also confirmed the final identity outcomes, annotation counts, five-request ledger and SHA-256 of the earlier closed ledger. The [initial study](PHASE_02A.md) and [follow-up](02A_FOLLOWUP.md) record earlier decisions.
+Independent review accepted Phase 2A. The claimed external 74-test run, timing, identity and annotation recounts and private ledger checks cannot be substantiated from available records. The [initial study](PHASE_02A.md) and [follow-up](02A_FOLLOWUP.md) record earlier decisions.
 
 ## What the experiment established
 

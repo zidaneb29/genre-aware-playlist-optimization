@@ -1,5 +1,7 @@
 # Related work · 2026-12-13
 
+**Follow-up · 2026-12-14.** The [implementation and prior-art audit](PRIOR_ART_AUDIT.md) revisits these samples at the original pins, checks the six new leads and separates research comparisons from reuse decisions. Start there for evidence dependence, taxonomy acquisition, matching, move planning, sequencing experiments and the verification record. The dates and pending questions below describe the original survey.
+
 See [Phase 2A source inspection](phases/02A_SOURCES.md) for pinned Beets, Picard, OpenNoise, Soundlore and MetaBrainz findings, including shared annotation lineage.
 
 Source sample by repository, not a runtime audit. Each link pins the inspected file and revision. Dates are GitHub pushed_at (activity signal only). License is GitHub's detected repository license. None detected means no reuse clearance. MIT copies require license and copyright retention. MPL files carry source and notice obligations on distribution. No code, data or assets imported. No project demonstrated Personal-tier end-to-end compatibility in this review.
